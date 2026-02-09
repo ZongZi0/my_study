@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0" version="29.3.8">
+  <diagram name="Gen5" id="hNeAduh9S7Bz4VmGVxiS">
+    <mxGraphModel dx="6893" dy="5340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xu1jRPLV8oyCe7nACJOn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=bottom;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;事务层&lt;/font&gt;" vertex="1">
+          <mxGeometry height="2700" width="4460" x="50" y="-1040" as="geometry" />
+        </mxCell>
+        <mxCell id="xu1jRPLV8oyCe7nACJOn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=bottom;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;数据链路层&lt;/font&gt;" vertex="1">
+          <mxGeometry height="2700" width="4460" x="50" y="2060" as="geometry" />
+        </mxCell>
+        <mxCell id="xu1jRPLV8oyCe7nACJOn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=bottom;" value="&lt;font style=&quot;font-size: 72px;&quot;&gt;物理层&lt;/font&gt;" vertex="1">
+          <mxGeometry height="2700" width="4460" x="50" y="5300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
